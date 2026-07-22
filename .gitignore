@@ -1,9 +1,56 @@
+# Virtual environments
 env/
 venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ML models
+models/*.pkl
+models/*.joblib
+
+# Dataset
 data/*.db
 data/*.csv
-models/*.pkl
-.ipynb_checkpoints/
-__pycache__/
-*.pyc
+data/*.xlsx
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Operating System
 .DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Build / Packaging
+build/
+dist/
+*.egg-info/
+
+# pytest
+.pytest_cache/
+
+# mypy
+.mypy_cache/
+
+# Ruff
+.ruff_cache/
+
+# Coverage
+.coverage
+htmlcov/
+
+# Streamlit
+.streamlit/secrets.toml
